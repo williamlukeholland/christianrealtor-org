@@ -41,6 +41,7 @@ SELL = [
     ("Selling with Luke", "/selling"),
     ("What's My Home Worth?", "/home-value"),
     ("Selling a Waterfront Home", "/waterfront#selling"),
+    ("List Your Home for Rent", "/renters"),
 ]
 AREAS_FEATURE = [
     ("Waterfront Homes", "/waterfront"),

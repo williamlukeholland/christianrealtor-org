@@ -1,0 +1,78 @@
+/* Shared buyer-guide components: the Buyer Advantage section, search tips,
+   the showing-request note, related-guide links, and guide switchers.
+   Linked from buyer pages only. Everything is namespaced "ba-" so page styles
+   and the iHomefinder widgets can't collide with it. */
+
+.ba-section {
+  --ba-garnet: #782F40;
+  --ba-garnet-dark: #3D1520;
+  --ba-gold: #CEB888;
+  --ba-cream: #FAF7F0;
+  --ba-cream-dark: #EDE3D5;
+  --ba-slate: #4A5568;
+  background: var(--ba-cream);
+  padding: 5rem 1.5rem;
+  font-family: "Lato", sans-serif;
+  color: #1A202C;
+  line-height: 1.7;
+}
+.ba-section *, .ba-section *::before, .ba-section *::after { box-sizing: border-box; }
+.ba-section.ba-white { background: #fff; }
+.ba-inner { max-width: 1100px; margin: 0 auto; }
+.ba-eyebrow { display: flex; align-items: center; gap: 0.75rem; margin-bottom: 0.9rem; }
+.ba-eyebrow .ba-line { width: 36px; height: 1px; background: var(--ba-gold); }
+.ba-eyebrow span { font-size: 0.75rem; letter-spacing: 0.18em; text-transform: uppercase; font-weight: 700; color: var(--ba-garnet); }
+.ba-title { font-family: "Playfair Display", serif; font-size: clamp(1.75rem, 3vw, 2.4rem); line-height: 1.2; color: var(--ba-garnet); font-weight: 700; margin: 0 0 1rem; }
+.ba-title em { font-style: italic; color: #a8894f; }
+.ba-lede { max-width: 720px; color: var(--ba-slate); font-size: 1.05rem; margin: 0 0 2.25rem; }
+.ba-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.25rem; margin: 0 0 2rem; padding: 0; list-style: none; }
+.ba-card { background: #fff; border: 1px solid var(--ba-cream-dark); border-top: 3px solid var(--ba-gold); padding: 1.5rem 1.5rem 1.35rem; border-radius: 2px; }
+.ba-section.ba-white .ba-card { background: var(--ba-cream); }
+.ba-card h3 { font-family: "Playfair Display", serif; font-size: 1.15rem; color: var(--ba-garnet-dark); margin: 0 0 0.5rem; line-height: 1.3; }
+.ba-card p { margin: 0; color: var(--ba-slate); font-size: 0.95rem; }
+.ba-actions { display: flex; flex-wrap: wrap; gap: 0.75rem; margin: 0 0 1.25rem; }
+.ba-btn { display: inline-block; padding: 0.85rem 1.6rem; font-weight: 700; font-size: 0.82rem; letter-spacing: 0.08em; text-transform: uppercase; text-decoration: none; border-radius: 2px; border: 2px solid var(--ba-garnet); transition: background 0.2s, color 0.2s; }
+.ba-btn-primary { background: var(--ba-garnet); color: #fff; }
+.ba-btn-primary:hover, .ba-btn-primary:focus-visible { background: var(--ba-garnet-dark); border-color: var(--ba-garnet-dark); }
+.ba-btn-secondary { background: transparent; color: var(--ba-garnet); }
+.ba-btn-secondary:hover, .ba-btn-secondary:focus-visible { background: var(--ba-garnet); color: #fff; }
+.ba-btn:focus-visible, .ba-links a:focus-visible, .ba-switch a:focus-visible { outline: 3px solid var(--ba-gold); outline-offset: 2px; }
+.ba-note { font-size: 0.85rem; color: var(--ba-slate); max-width: 780px; margin: 0; }
+.ba-note strong { color: var(--ba-garnet-dark); }
+
+/* "Requested vs. confirmed" showing note */
+.ba-showing { background: #fff; border-left: 4px solid var(--ba-garnet); padding: 1.1rem 1.35rem; margin: 0 0 1.5rem; max-width: 780px; }
+.ba-section.ba-white .ba-showing { background: var(--ba-cream); }
+.ba-showing p { margin: 0; font-size: 0.95rem; color: var(--ba-slate); }
+.ba-showing strong { color: var(--ba-garnet-dark); }
+
+/* Search tips (keyword search how-to) */
+.ba-steps { counter-reset: ba-step; list-style: none; padding: 0; margin: 0 0 2rem; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1.25rem; }
+.ba-steps li { counter-increment: ba-step; background: #fff; border: 1px solid var(--ba-cream-dark); padding: 1.35rem 1.35rem 1.2rem; position: relative; }
+.ba-steps li::before { content: counter(ba-step); display: inline-flex; align-items: center; justify-content: center; width: 2rem; height: 2rem; border-radius: 50%; background: var(--ba-garnet); color: #fff; font-weight: 700; font-size: 0.9rem; margin-bottom: 0.6rem; }
+.ba-steps h3 { font-family: "Playfair Display", serif; font-size: 1.05rem; color: var(--ba-garnet-dark); margin: 0 0 0.35rem; }
+.ba-steps p { margin: 0; font-size: 0.92rem; color: var(--ba-slate); }
+.ba-steps code { font-family: inherit; background: var(--ba-cream-dark); color: var(--ba-garnet-dark); padding: 0.05rem 0.35rem; border-radius: 2px; font-size: 0.88rem; }
+
+/* Related guides */
+.ba-links-wrap { border-top: 1px solid var(--ba-cream-dark); padding-top: 1.5rem; margin-top: 2rem; }
+.ba-links-title { font-size: 0.75rem; letter-spacing: 0.16em; text-transform: uppercase; font-weight: 700; color: var(--ba-garnet); margin: 0 0 0.75rem; }
+.ba-links { display: flex; flex-wrap: wrap; gap: 0.6rem; list-style: none; padding: 0; margin: 0; }
+.ba-links a { display: inline-block; padding: 0.5rem 0.95rem; border: 1px solid var(--ba-cream-dark); background: #fff; color: var(--ba-garnet); text-decoration: none; font-size: 0.88rem; font-weight: 700; border-radius: 999px; }
+.ba-links a:hover { border-color: var(--ba-garnet); }
+
+/* Guide switcher (waterfront homes vs. waterfront condos) */
+.ba-switch { max-width: 1100px; margin: 0 auto; background: #fff; border: 1px solid var(--ba-cream-dark); border-left: 4px solid var(--ba-gold); padding: 1.1rem 1.35rem; font-family: "Lato", sans-serif; font-size: 0.97rem; color: var(--ba-slate, #4A5568); line-height: 1.7; }
+.ba-switch strong { color: #3D1520; }
+.ba-switch a { color: #782F40; font-weight: 700; }
+.ba-switch-wrap { background: #FAF7F0; padding: 2rem 1.5rem 0; }
+
+@media (max-width: 860px) {
+  .ba-steps { grid-template-columns: 1fr; }
+}
+@media (max-width: 700px) {
+  .ba-section { padding: 3.5rem 1rem; }
+  .ba-grid { grid-template-columns: 1fr; }
+  .ba-switch-wrap { padding: 1.5rem 1rem 0; }
+  .ba-btn { width: 100%; text-align: center; }
+}
