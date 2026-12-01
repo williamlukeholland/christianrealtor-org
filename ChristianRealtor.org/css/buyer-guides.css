@@ -76,3 +76,30 @@
   .ba-switch-wrap { padding: 1.5rem 1rem 0; }
   .ba-btn { width: 100%; text-align: center; }
 }
+
+/* Crawlable, dated market data box (sits beside the iHomefinder market widget) */
+.ba-data { margin: 1.75rem 0 0.5rem; background: #fff; border: 1px solid #EDE3D5; border-top: 3px solid #782F40; border-radius: 4px; padding: 1.4rem 1.5rem; font-family: "Lato", sans-serif; color: #1A202C; }
+.ba-data h3 { font-family: "Playfair Display", serif; font-size: 1.2rem; color: #3D1520; margin: 0 0 0.35rem; line-height: 1.3; }
+.ba-data .ba-data-answer { margin: 0 0 1rem; color: #4A5568; font-size: 0.97rem; line-height: 1.7; }
+.ba-data .ba-data-answer strong { color: #3D1520; }
+.ba-data-scroll { overflow-x: auto; -webkit-overflow-scrolling: touch; }
+.ba-data table { width: 100%; border-collapse: collapse; font-size: 0.9rem; min-width: 520px; }
+.ba-data caption { text-align: left; font-size: 0.78rem; letter-spacing: 0.08em; text-transform: uppercase; font-weight: 700; color: #782F40; padding-bottom: 0.5rem; }
+.ba-data th, .ba-data td { text-align: left; padding: 0.55rem 0.6rem; border-bottom: 1px solid #EDE3D5; vertical-align: top; }
+.ba-data thead th { background: #FAF7F0; color: #782F40; font-size: 0.74rem; letter-spacing: 0.05em; text-transform: uppercase; }
+.ba-data tbody th { font-weight: 700; color: #3D1520; }
+.ba-data .ba-data-source { margin: 0.85rem 0 0; font-size: 0.8rem; color: #5a6474; line-height: 1.6; }
+.ba-data .ba-data-source a { color: #782F40; font-weight: 700; }
+.ba-data-scroll:focus-visible { outline: 3px solid #CEB888; outline-offset: 2px; }
+@media (max-width: 700px) { .ba-data { padding: 1.1rem 1rem; } }
+@media (max-width: 600px) {
+  .ba-data table { min-width: 0; }
+  .ba-data caption { white-space: normal; }
+  .ba-data thead { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0,0,0,0); }
+  .ba-data tbody tr { display: block; border: 1px solid #EDE3D5; border-radius: 4px; margin-bottom: 0.75rem; padding: 0.35rem 0.75rem; }
+  .ba-data tbody th, .ba-data tbody td { display: flex; justify-content: space-between; gap: 1rem; border-bottom: 1px solid #f3ede3; padding: 0.45rem 0; }
+  .ba-data tbody tr > :last-child { border-bottom: 0; }
+  .ba-data tbody th { font-size: 0.98rem; }
+  .ba-data tbody td::before { content: attr(data-label); color: #5a6474; font-size: 0.8rem; max-width: 55%; text-align: left; }
+  .ba-data tbody td { text-align: right; }
+}

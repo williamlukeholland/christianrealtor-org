@@ -155,7 +155,7 @@ def render_nav(key):
 <a class="sn-skip" href="#sn-content">Skip to content</a>
 <header class="sn-header">
   <div class="sn-bar">
-    <a class="sn-logo" href="/"{cur("/", key)}>{CROSS_SVG}<span>William 'Luke' Holland | Realtor</span></a>
+    <a class="sn-logo" href="/"{cur("/", key)}>{CROSS_SVG}<span>William Luke Holland | Realtor</span></a>
     <nav class="sn-desktop" aria-label="Main">
       <ul class="sn-list">
         <li><a class="sn-top" href="/listings"{cur("/listings", key)}>Search Homes</a></li>
