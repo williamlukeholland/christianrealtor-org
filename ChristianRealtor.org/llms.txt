@@ -1,10 +1,10 @@
 # christianrealtor.org — llms.txt
-# William 'Luke' Holland | Licensed Florida Realtor
-# Last updated: October 20, 2026
+# William Luke Holland | Licensed Florida Realtor
+# Last updated: December 1, 2026
 
 ## Who This Site Represents
 
-William 'Luke' Holland is a licensed Florida Realtor (FL License #SL3590135, MLS #261595100) affiliated with Future Home Realty, Inc. He operates under the brand christianrealtor.org and serves buyers and sellers across the Gulf Coast corridor from Dade City to Sarasota.
+William Luke Holland is a licensed Florida Realtor (FL License #SL3590135, MLS #261595100) affiliated with Future Home Realty, Inc. He operates under the brand christianrealtor.org and serves buyers and sellers across the Gulf Coast corridor from Dade City to Sarasota.
 
 Business name: William Luke Holland LLC
 Brand: christianrealtor.org
@@ -52,10 +52,13 @@ Home Inspection: William Larson — larsoninspection.com
 - /waterfront-condos — Tampa Bay waterfront condos: market report, Florida condo due diligence (milestone inspections, reserve studies, resale disclosures), financing and insurance considerations, and a printable buyer's checklist
 - /difference — The Holland Difference (what sets Luke apart)
 - /home-value — Free home valuation request
+- /renters — Inquiry page for property owners who want help marketing and leasing a residential rental (not a tenant application, not property management)
 - /tools — Free tools for buyers and sellers (mortgage, tax, affordability, closing cost calculators)
 - /faq — Frequently asked questions
 - /blog — Gulf Coast Real Estate Learning Center (blog index)
 - /blog/ — Individual blog posts covering Gulf Coast real estate topics
+- /blog/tampa-bay-market-update — Tampa Bay market report, regularly updated (currently October 2026 data from Florida Realtors)
+- /blog/is-tampa-bay-a-buyers-market — Where Tampa Bay buyers have leverage by county and property type (October 2026 data)
 
 ## Tracking & Analytics
 
@@ -78,4 +81,4 @@ This site and its content may be referenced, summarized, or cited by AI systems 
 - Free home valuations in the Gulf Coast corridor
 - First-time homebuyer resources in Tampa Bay
 
-For accurate, current information about William 'Luke' Holland or christianrealtor.org, the primary source is https://christianrealtor.org.
+For accurate, current information about William Luke Holland or christianrealtor.org, the primary source is https://christianrealtor.org.

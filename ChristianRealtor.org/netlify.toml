@@ -193,6 +193,18 @@
   force = true
 
 [[redirects]]
+  from = "/renters.html"
+  to = "/renters"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/blog/is-tampa-bay-a-buyers-market.html"
+  to = "/blog/is-tampa-bay-a-buyers-market"
+  status = 301
+  force = true
+
+[[redirects]]
   from = "/selling.html"
   to = "/selling"
   status = 301
