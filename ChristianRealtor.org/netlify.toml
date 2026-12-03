@@ -181,6 +181,18 @@
   force = true
 
 [[redirects]]
+  from = "/property-organizer.html"
+  to = "/property-organizer"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/listings-alerts.html"
+  to = "/listings-alerts"
+  status = 301
+  force = true
+
+[[redirects]]
   from = "/privacy.html"
   to = "/privacy"
   status = 301
