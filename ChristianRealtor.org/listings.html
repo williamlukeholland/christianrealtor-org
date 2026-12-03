@@ -167,47 +167,47 @@
 
 
 
-  /* SEARCH HERO (matches /sign) */
-  #search-hero { background: linear-gradient(160deg, var(--navy) 0%, #3D1520 100%); padding: 7rem 2rem 5.5rem; }
-  .search-hero-inner { max-width: 1200px; margin: 0 auto; }
-  .hero-eyebrow { display: flex; align-items: center; gap: 0.75rem; margin-bottom: 0.9rem; }
-  .hero-eyebrow .line { width: 32px; height: 1px; background: var(--gold); }
-  .hero-eyebrow span { color: var(--gold); font-size: 0.75rem; letter-spacing: 0.18em; text-transform: uppercase; font-weight: 700; }
-  #search-hero h1 { font-family: "Playfair Display", serif; font-size: clamp(1.9rem, 4vw, 3rem); color: var(--white); line-height: 1.15; font-weight: 700; margin-bottom: 0.9rem; max-width: 820px; }
-  #search-hero h1 em { font-style: italic; color: var(--gold); }
-  #search-hero p { color: rgba(255,255,255,0.82); font-size: 1.02rem; font-weight: 300; max-width: 660px; margin-bottom: 1.6rem; }
-  .action-row { display: flex; gap: 0.75rem; flex-wrap: wrap; }
-  .action-row.center { justify-content: center; }
-  .act { display: inline-flex; align-items: center; justify-content: center; gap: 0.5rem; padding: 0.95rem 1.5rem; border-radius: 3px; font-size: 0.82rem; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; text-decoration: none; transition: background 0.2s, color 0.2s, border-color 0.2s, transform 0.15s; min-height: 48px; }
+  /* SEARCH WORKSPACE HEADER (compact; the search below is the main content) */
+  #search-hero { background: #FAF9F6; padding: 5.25rem 2rem 0.9rem; border-bottom: 1px solid #E6DED1; }
+  .search-hero-inner { max-width: 1400px; margin: 0 auto; display: flex; align-items: flex-end; justify-content: space-between; gap: 0.75rem 2rem; flex-wrap: wrap; }
+  .search-hero-text { max-width: 760px; }
+  .hero-eyebrow { margin-bottom: 0.3rem; }
+  .hero-eyebrow span { color: #7A5C2E; font-size: 0.72rem; letter-spacing: 0.18em; text-transform: uppercase; font-weight: 700; }
+  #search-hero h1 { font-family: "Playfair Display", serif; font-size: clamp(1.5rem, 2.6vw, 2.1rem); color: #252525; line-height: 1.2; font-weight: 700; margin-bottom: 0.3rem; }
+  #search-hero h1 em { font-style: italic; color: var(--navy); font-weight: 600; }
+  .search-hero-lede { color: #3A3632; font-size: 0.96rem; max-width: 720px; }
+  .search-hero-links { display: flex; flex-wrap: wrap; gap: 0.5rem; }
+  .search-hero-links .act { min-height: 44px; padding: 0.6rem 1.1rem; font-size: 0.82rem; letter-spacing: 0.02em; text-transform: none; }
+  .search-collections { max-width: 1400px; margin: 0.85rem auto 0; list-style: none; display: flex; flex-wrap: wrap; gap: 0.25rem 1.5rem; }
+  .search-collections a { display: inline-flex; align-items: center; min-height: 36px; color: #3A3632; font-size: 0.9rem; font-weight: 700; text-decoration: none; border-bottom: 1px solid transparent; }
+  .search-collections a:hover { color: var(--navy); border-bottom-color: var(--gold); }
+  .search-collections li:first-child::before { content: "Popular:"; color: #5C5650; font-size: 0.85rem; margin-right: 0.75rem; font-weight: 400; }
+  .act { display: inline-flex; align-items: center; justify-content: center; gap: 0.5rem; padding: 0.95rem 1.5rem; border-radius: 3px; font-size: 0.82rem; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; text-decoration: none; transition: background 0.2s, color 0.2s, border-color 0.2s; min-height: 48px; }
   .act svg { width: 18px; height: 18px; fill: currentColor; flex-shrink: 0; }
-  .act:active { transform: scale(0.98); }
-  .act:focus-visible, .path-card:focus-visible, #listings-faq summary:focus-visible, .area-group a:focus-visible { outline: 3px solid var(--gold); outline-offset: 2px; }
-  .act-primary { background: var(--gold); color: #3D1520; border: 1px solid var(--gold); }
-  .act-primary:hover { background: var(--gold-light); border-color: var(--gold-light); }
-  .act-outline { background: transparent; color: var(--white); border: 1px solid rgba(255,255,255,0.45); }
+  .act:focus-visible, #listings-faq summary:focus-visible, .area-group a:focus-visible, .search-collections a:focus-visible { outline: 3px solid var(--gold); outline-offset: 2px; }
+  .act-primary { background: var(--navy); color: #fff; border: 1px solid var(--navy); }
+  .act-primary:hover { background: #3D1520; border-color: #3D1520; }
+  .act-outline { background: transparent; color: var(--white); border: 1px solid rgba(255,255,255,0.55); }
   .act-outline:hover { border-color: var(--gold); color: var(--gold); }
   .act-navy { background: var(--navy); color: var(--white); border: 1px solid var(--navy); }
   .act-navy:hover { background: #3D1520; }
-  .act-ghost { background: transparent; color: var(--navy); border: 1px solid var(--navy); }
-  .act-ghost:hover { background: var(--navy); color: var(--white); }
+  .act-ghost { background: #fff; color: #252525; border: 1px solid #D9CFBF; }
+  .act-ghost:hover { border-color: var(--navy); color: var(--navy); }
+  .action-row { display: flex; gap: 0.75rem; flex-wrap: wrap; }
+  .action-row.center { justify-content: center; }
 
-  /* QUICK PATHS */
-  #paths { padding: 0 2rem; margin-top: -3rem; position: relative; z-index: 2; }
-  .path-grid { max-width: 1200px; margin: 0 auto; display: grid; grid-template-columns: repeat(4, 1fr); gap: 1rem; }
-  .path-card { display: flex; align-items: center; gap: 0.9rem; background: var(--white); border-radius: 4px; padding: 1.2rem 1.25rem; text-decoration: none; box-shadow: 0 10px 30px rgba(61,21,32,0.14); border-top: 4px solid var(--navy); transition: transform 0.2s, box-shadow 0.2s; }
-  .path-card:hover { transform: translateY(-3px); box-shadow: 0 16px 36px rgba(61,21,32,0.2); }
-  .path-gold { border-top-color: var(--gold); }
-  .path-icon { width: 46px; height: 46px; border-radius: 50%; display: inline-flex; align-items: center; justify-content: center; flex-shrink: 0; background: var(--navy); }
-  .path-gold .path-icon { background: var(--gold); }
-  .path-icon svg { width: 22px; height: 22px; fill: var(--white); }
-  .path-text { display: flex; flex-direction: column; min-width: 0; }
-  .path-kicker { font-size: 0.68rem; letter-spacing: 0.16em; text-transform: uppercase; color: var(--slate); font-weight: 700; }
-  .path-title { font-family: "Playfair Display", serif; font-size: 1.12rem; color: var(--navy); font-weight: 700; line-height: 1.2; }
+  /* IDX CONTAINER: full width, with space reserved so the page doesn't jump while the search loads */
+  #idx-search { padding: 0.75rem 1.25rem 2.5rem; min-height: 80vh; background: #fff; }
+  .idx-inner { max-width: 1600px; margin: 0 auto; }
+  #about-search { padding: 2.5rem 2rem 0; background: #fff; }
+  #about-search p { color: #3A3632; max-width: 860px; font-size: 0.96rem; }
+  #about-search a { color: var(--navy); font-weight: 700; }
+  .about-search-title { font-family: "Playfair Display", serif; font-size: 1.35rem; color: #252525; margin-bottom: 0.5rem; }
 
   /* SECTIONS */
   section { scroll-margin-top: 70px; }
   .section-inner { max-width: 1200px; margin: 0 auto; }
-  #search-tips, #by-area, #buyer-advantage { padding: 4.5rem 2rem; }
+  #search-tips, #by-area, #buyer-advantage { padding: 4rem 2rem; }
   .band-cream { background: var(--cream); border-top: 1px solid rgba(206,184,136,0.35); border-bottom: 1px solid rgba(206,184,136,0.35); }
   .section-head { max-width: 760px; margin-bottom: 1.75rem; }
   .chip { display: inline-block; font-size: 0.68rem; letter-spacing: 0.16em; text-transform: uppercase; font-weight: 700; padding: 0.3rem 0.75rem; border-radius: 2px; margin-bottom: 0.75rem; }
@@ -219,10 +219,6 @@
   .section-head p { color: var(--slate); font-size: 0.98rem; }
   .sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0,0,0,0); white-space: nowrap; border: 0; }
   .fine { font-size: 0.85rem; color: var(--slate); margin: 0 0 1.5rem; max-width: 780px; }
-
-  /* IDX CONTAINER */
-  #idx-search { padding: 3.5rem 2rem 4rem; min-height: 70vh; }
-  .idx-inner { max-width: 1400px; margin: 0 auto; }
 
   /* TIPS */
   .tip-steps { counter-reset: tip; list-style: none; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1.25rem; }
@@ -292,17 +288,14 @@
 
   /* RESPONSIVE */
   @media (max-width: 900px) {
-    #search-hero { padding: 5.75rem 1.25rem 4.25rem; }
-    #search-hero p { font-size: 0.95rem; }
-    #search-hero .action-row { display: grid; grid-template-columns: 1fr 1fr; gap: 0.6rem; }
-    #search-hero .action-row .act-primary { grid-column: 1 / -1; }
-    #paths { padding: 0 1rem; margin-top: -2.5rem; }
-    .path-grid { grid-template-columns: 1fr 1fr; gap: 0.75rem; }
-    .path-card { flex-direction: column; align-items: flex-start; gap: 0.55rem; padding: 1rem; }
-    .path-icon { width: 40px; height: 40px; }
-    .path-icon svg { width: 20px; height: 20px; }
-    .path-title { font-size: 1.02rem; }
-    #idx-search { padding: 2.25rem 0.75rem 3rem; }
+    #search-hero { padding: 4.75rem 1rem 0.6rem; }
+    .search-hero-lede { font-size: 0.9rem; }
+    .search-hero-links { width: 100%; display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 0.4rem; }
+    .search-hero-links .act { padding: 0.5rem 0.4rem; font-size: 0.78rem; }
+    .search-collections { gap: 0 1rem; margin-top: 0.4rem; }
+    .search-collections li:first-child::before { display: none; }
+    #idx-search { padding: 0.5rem 0.25rem 2rem; }
+    #about-search { padding: 2rem 1rem 0; }
     #search-tips, #by-area, #buyer-advantage { padding: 3rem 1rem; }
     .section-head { margin-bottom: 1.25rem; }
     .tip-steps, .area-groups { grid-template-columns: 1fr; }
@@ -343,6 +336,7 @@ window.widgetTracker("send", "pageview");
 <!-- end iHomefinder Kestrel -->
 <!-- SITE NAV ASSETS:START (generated by site-tools/sync-nav.py) -->
 <link rel="stylesheet" href="/css/nav.css">
+<link rel="stylesheet" href="/css/site.css">
 <script>document.documentElement.classList.add('sn-js');</script>
 <script src="/js/nav.js" defer></script>
 <!-- SITE NAV ASSETS:END -->
@@ -353,21 +347,40 @@ window.widgetTracker("send", "pageview");
 <a class="sn-skip" href="#sn-content">Skip to content</a>
 <header class="sn-header">
   <div class="sn-bar">
-    <a class="sn-logo" href="/"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false"><rect x="10.5" y="2" width="3" height="20" rx="1"/><rect x="3" y="8" width="18" height="3" rx="1"/></svg><span>William Luke Holland | Realtor</span></a>
+    <a class="sn-logo" href="/"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false"><rect x="10.5" y="2" width="3" height="20" rx="1"/><rect x="3" y="8" width="18" height="3" rx="1"/></svg><span>William Luke Holland<span class="sn-logo-sub"> | Realtor</span></span></a>
     <nav class="sn-desktop" aria-label="Main">
       <ul class="sn-list">
-        <li><a class="sn-top" href="/listings" aria-current="page">Search Homes</a></li>
+        <li class="sn-dd sn-current">
+          <a class="sn-top" href="/listings" aria-current="page">Search Homes</a>
+          <button class="sn-caret" type="button" aria-expanded="false" aria-controls="sn-dd-search"><span class="sn-vh">Search Homes menu</span></button>
+          <div class="sn-menu sn-two" id="sn-dd-search">
+            <div>
+              <p class="sn-col-head">Find Homes</p>
+              <ul>
+                <li><a href="/listings" aria-current="page">Search All Homes</a></li>
+                <li><a href="/waterfront">Waterfront Homes</a></li>
+                <li><a href="/waterfront-condos">Waterfront Condos</a></li>
+                <li><a href="/new-construction">New Construction</a></li>
+                <li><a href="/featured-listings">Luke's Listings</a></li>
+              </ul>
+            </div>
+            <div class="sn-col-feature">
+              <p class="sn-col-head">Your Search</p>
+              <ul>
+                <li><a href="/property-organizer">My Home Search<span class="sn-note">Saved homes and saved searches</span></a></li>
+                <li><a href="/listings-alerts">Listing Alerts<span class="sn-note">New matches by email</span></a></li>
+              </ul>
+            </div>
+          </div>
+        </li>
         <li class="sn-dd">
           <a class="sn-top" href="/buying">Buy</a>
           <button class="sn-caret" type="button" aria-expanded="false" aria-controls="sn-dd-buy"><span class="sn-vh">Buy menu</span></button>
           <div class="sn-menu" id="sn-dd-buy">
             <ul>
               <li><a href="/buying">Buying with Luke</a></li>
-              <li><a href="/listings" aria-current="page">Search Homes for Sale</a></li>
-              <li><a href="/buying#smart-search">Smart Search &amp; Alerts</a></li>
-              <li><a href="/new-construction">New Construction</a></li>
-              <li><a href="/waterfront">Waterfront Homes</a></li>
-              <li><a href="/waterfront-condos">Waterfront Condo Buyer's Guide</a></li>
+              <li><a href="/buying#buyer-advantage">The Buyer Advantage</a></li>
+              <li><a href="/tools">Mortgage &amp; Tax Calculators</a></li>
             </ul>
           </div>
         </li>
@@ -379,20 +392,20 @@ window.widgetTracker("send", "pageview");
               <li><a href="/selling">Selling with Luke</a></li>
               <li><a href="/home-value">What's My Home Worth?</a></li>
               <li><a href="/waterfront#selling">Selling a Waterfront Home</a></li>
-              <li><a href="/renters">List Your Home for Rent</a></li>
             </ul>
           </div>
         </li>
+        <li class="sn-plain"><a class="sn-top" href="/renters">Rent</a></li>
         <li class="sn-dd sn-dd-mega">
           <a class="sn-top" href="/areas">Areas</a>
           <button class="sn-caret" type="button" aria-expanded="false" aria-controls="sn-dd-areas"><span class="sn-vh">Areas menu</span></button>
           <div class="sn-menu sn-mega" id="sn-dd-areas">
           <div class="sn-col-feature">
-            <p class="sn-col-head">Waterfront</p>
+            <p class="sn-col-head">Start Here</p>
             <ul>
+              <li><a href="/areas">All Area Guides</a></li>
               <li><a href="/waterfront">Waterfront Homes</a></li>
               <li><a href="/waterfront-condos">Waterfront Condos</a></li>
-              <li><a href="/areas">All Areas</a></li>
             </ul>
           </div>
           <div>
@@ -428,17 +441,27 @@ window.widgetTracker("send", "pageview");
           <button class="sn-top sn-top-btn" type="button" aria-expanded="false" aria-controls="sn-dd-resources">Resources</button>
           <div class="sn-menu" id="sn-dd-resources">
             <ul>
-              <li><a href="/blog">Blog</a></li>
-              <li><a href="/blog/tampa-bay-market-update">Tampa Bay Market Update</a></li>
-              <li><a href="/tools">Tools &amp; Calculators</a></li>
-              <li><a href="/process">Buying &amp; Selling Process</a></li>
+              <li><a href="/blog/tampa-bay-market-update">Monthly Market Update</a></li>
+              <li><a href="/blog">Blog &amp; Guides</a></li>
+              <li><a href="/process">How the Process Works</a></li>
               <li><a href="/faq">FAQ</a></li>
             </ul>
           </div>
         </li>
-        <li><a class="sn-top" href="/difference">About</a></li>
+        <li class="sn-dd">
+          <a class="sn-top" href="/difference">About</a>
+          <button class="sn-caret" type="button" aria-expanded="false" aria-controls="sn-dd-about"><span class="sn-vh">About menu</span></button>
+          <div class="sn-menu" id="sn-dd-about">
+            <ul>
+              <li><a href="/difference">The Holland Difference</a></li>
+              <li><a href="/#testimonials">Client Reviews</a></li>
+              <li><a href="/#contact">Contact Luke</a></li>
+            </ul>
+          </div>
+        </li>
       </ul>
     </nav>
+    <a class="sn-account" href="/property-organizer"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true" focusable="false"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4.4 3.6-7 8-7s8 2.6 8 7"/></svg><span class="sn-account-label">My Home Search</span></a>
     <a class="sn-cta" href="/home-value">What's My Home Worth?</a>
     <a class="sn-toggle" href="#sn-panel" aria-controls="sn-panel"><span class="sn-toggle-bars" aria-hidden="true"><span></span><span></span><span></span></span><span class="sn-toggle-label">Menu</span></a>
   </div>
@@ -451,18 +474,28 @@ window.widgetTracker("send", "pageview");
     </div>
     <nav aria-label="Main">
       <div class="sn-quick">
-        <a class="sn-btn sn-btn-gold" href="/listings" aria-current="page">Search Homes</a>
+        <a class="sn-btn sn-btn-primary" href="/listings" aria-current="page">Search Homes</a>
+        <a class="sn-btn sn-btn-outline" href="/property-organizer">My Home Search</a>
         <a class="sn-btn sn-btn-outline" href="/home-value">What's My Home Worth?</a>
       </div>
+      <details class="sn-acc" open>
+        <summary>Search Homes</summary>
+        <ul>
+          <li><a href="/listings" aria-current="page">Search All Homes</a></li>
+          <li><a href="/waterfront">Waterfront Homes</a></li>
+          <li><a href="/waterfront-condos">Waterfront Condos</a></li>
+          <li><a href="/new-construction">New Construction</a></li>
+          <li><a href="/featured-listings">Luke's Listings</a></li>
+          <li><a href="/property-organizer">My Home Search</a></li>
+          <li><a href="/listings-alerts">Listing Alerts</a></li>
+        </ul>
+      </details>
       <details class="sn-acc">
         <summary>Buy</summary>
         <ul>
           <li><a href="/buying">Buying with Luke</a></li>
-          <li><a href="/listings" aria-current="page">Search Homes for Sale</a></li>
-          <li><a href="/buying#smart-search">Smart Search &amp; Alerts</a></li>
-          <li><a href="/new-construction">New Construction</a></li>
-          <li><a href="/waterfront">Waterfront Homes</a></li>
-          <li><a href="/waterfront-condos">Waterfront Condo Buyer's Guide</a></li>
+          <li><a href="/buying#buyer-advantage">The Buyer Advantage</a></li>
+          <li><a href="/tools">Mortgage &amp; Tax Calculators</a></li>
         </ul>
       </details>
       <details class="sn-acc">
@@ -471,15 +504,15 @@ window.widgetTracker("send", "pageview");
           <li><a href="/selling">Selling with Luke</a></li>
           <li><a href="/home-value">What's My Home Worth?</a></li>
           <li><a href="/waterfront#selling">Selling a Waterfront Home</a></li>
-          <li><a href="/renters">List Your Home for Rent</a></li>
         </ul>
       </details>
+      <a class="sn-acc-link" href="/renters">Rent Out Your Home</a>
       <details class="sn-acc">
         <summary>Areas &amp; Waterfront</summary>
         <ul class="sn-feature">
+          <li><a href="/areas">All Area Guides</a></li>
           <li><a href="/waterfront">Waterfront Homes</a></li>
           <li><a href="/waterfront-condos">Waterfront Condos</a></li>
-          <li><a href="/areas">All Areas</a></li>
         </ul>
         <details class="sn-acc sn-acc-sub">
           <summary>Tampa &amp; Hillsborough</summary>
@@ -512,17 +545,20 @@ window.widgetTracker("send", "pageview");
       <details class="sn-acc">
         <summary>Resources</summary>
         <ul>
-          <li><a href="/blog">Blog</a></li>
-          <li><a href="/blog/tampa-bay-market-update">Tampa Bay Market Update</a></li>
-          <li><a href="/tools">Tools &amp; Calculators</a></li>
-          <li><a href="/process">Buying &amp; Selling Process</a></li>
+          <li><a href="/blog/tampa-bay-market-update">Monthly Market Update</a></li>
+          <li><a href="/blog">Blog &amp; Guides</a></li>
+          <li><a href="/process">How the Process Works</a></li>
           <li><a href="/faq">FAQ</a></li>
         </ul>
       </details>
-      <ul class="sn-plain">
-        <li><a href="/difference">About Luke</a></li>
-        <li><a href="/#contact">Contact Luke</a></li>
-      </ul>
+      <details class="sn-acc">
+        <summary>About</summary>
+        <ul>
+          <li><a href="/difference">The Holland Difference</a></li>
+          <li><a href="/#testimonials">Client Reviews</a></li>
+          <li><a href="/#contact">Contact Luke</a></li>
+        </ul>
+      </details>
       <div class="sn-text">
         <a class="sn-btn sn-btn-dark" href="sms:+18134371742?&amp;body=Hi%20Luke%2C%20I%20have%20a%20question%3A%20" data-cta="mobile_menu">Text Luke</a>
         <p class="sn-text-note">Prefer to talk? Call <a href="tel:+18134371742">(813) 437-1742</a></p>
@@ -533,65 +569,45 @@ window.widgetTracker("send", "pageview");
 <span id="sn-content" tabindex="-1"></span>
 <!-- SITE NAV:END -->
 
-<!-- SEARCH HERO (styled after /sign). Note: the iHomefinder search rewrites this page's first h1 and
-     the browser title to "Property Search"; the KEEP PAGE TITLE script below restores both. -->
-<section id="search-hero">
+<!-- SEARCH WORKSPACE: compact header, then the iHomefinder search as the first functional element.
+     Note: the iHomefinder search rewrites this page's first h1 and the browser title to "Property Search";
+     the KEEP PAGE TITLE script below restores both. -->
+<section id="search-hero" aria-labelledby="listings-h1">
   <div class="search-hero-inner">
-    <div class="hero-eyebrow"><span class="line"></span><span>Live MLS Listings</span></div>
-    <h1 id="listings-h1">Tampa Bay Homes for Sale, <em>Dade City to Sarasota</em></h1>
-    <p>Search every home on the market across Pasco, Hillsborough, Pinellas, Manatee, and Sarasota counties. Filter by price, beds, and baths, map an area, or search for features like a dock, pool, or guest house. Found one you like? Request a private showing right from the listing.</p>
-    <div class="action-row">
-      <a class="act act-primary" href="#idx-search" data-track="listings_hero_search">
-        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M10 2a8 8 0 0 1 6.32 12.9l5.39 5.4-1.41 1.4-5.4-5.39A8 8 0 1 1 10 2zm0 2a6 6 0 1 0 0 12 6 6 0 0 0 0-12z"/></svg>
-        Start Your Search
-      </a>
-      <a class="act act-outline" href="sms:+18134371742?&amp;body=Hi%20Luke%2C%20I%27m%20searching%20for%20a%20home%20and%20have%20a%20question%3A%20" data-track="listings_hero_text">
-        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 3h16a2 2 0 0 1 2 2v11a2 2 0 0 1-2 2H8l-5 4V5a2 2 0 0 1 2-2z"/></svg>
-        Text Luke
-      </a>
-      <a class="act act-outline" href="tel:+18134371742" data-track="listings_hero_call">
-        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg>
-        Call
-      </a>
+    <div class="search-hero-text">
+      <p class="hero-eyebrow"><span>Live MLS Listings</span></p>
+      <h1 id="listings-h1">Tampa Bay Homes for Sale, <em>Dade City to Sarasota</em></h1>
+      <p class="search-hero-lede">Every home on the market across Pasco, Hillsborough, Pinellas, Manatee, and Sarasota counties, updated throughout the day. Browse freely; save homes and searches when you're ready.</p>
     </div>
+    <nav class="search-hero-links" aria-label="Your home search">
+      <a class="act act-navy" href="/property-organizer" data-track="listings_organizer">My Home Search</a>
+      <a class="act act-ghost" href="/listings-alerts" data-track="listings_alerts">Listing Alerts</a>
+      <a class="act act-ghost" href="sms:+18134371742?&amp;body=Hi%20Luke%2C%20I%27m%20searching%20for%20a%20home%20and%20have%20a%20question%3A%20" data-track="listings_hero_text">Text Luke</a>
+    </nav>
   </div>
-</section>
-
-<!-- QUICK PATHS -->
-<section id="paths" aria-labelledby="paths-title">
-  <h2 id="paths-title" class="sr-only">Ways to search</h2>
-  <div class="path-grid">
-    <a href="/waterfront" class="path-card" data-track="listings_path_waterfront">
-      <span class="path-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 17c2 0 2-1.5 4-1.5S8 17 10 17s2-1.5 4-1.5 2 1.5 4 1.5 2-1.5 4-1.5v2c-2 0-2 1.5-4 1.5s-2-1.5-4-1.5-2 1.5-4 1.5-2-1.5-4-1.5S4 19 2 19v-2zM12 3l8 6h-2v5h-4v-4h-4v4H6V9H4l8-6z"/></svg></span>
-      <span class="path-text"><span class="path-kicker">Shop</span><span class="path-title">Waterfront Homes</span></span>
-    </a>
-    <a href="/waterfront-condos" class="path-card path-gold" data-track="listings_path_condos">
-      <span class="path-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 21V5l8-3v5l8 3v11h-6v-4h-4v4H4zm3-13h2V6H7v2zm0 4h2v-2H7v2zm0 4h2v-2H7v2zm8-2h2v-2h-2v2z"/></svg></span>
-      <span class="path-text"><span class="path-kicker">Shop</span><span class="path-title">Waterfront Condos</span></span>
-    </a>
-    <a href="/new-construction" class="path-card path-gold" data-track="listings_path_new">
-      <span class="path-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3 2 11h3v9h5v-6h4v6h5v-9h3L12 3z"/></svg></span>
-      <span class="path-text"><span class="path-kicker">Explore</span><span class="path-title">New Construction</span></span>
-    </a>
-    <a href="/featured-listings" class="path-card" data-track="listings_path_featured">
-      <span class="path-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 2 3.09 6.26L22 9.27l-5 4.87L18.18 21 12 17.77 5.82 21 7 14.14l-5-4.87 6.91-1.01L12 2z"/></svg></span>
-      <span class="path-text"><span class="path-kicker">See</span><span class="path-title">Luke's Listings</span></span>
-    </a>
-  </div>
+  <ul class="search-collections" aria-label="Popular searches">
+    <li><a href="/waterfront" data-track="listings_path_waterfront">Waterfront Homes</a></li>
+    <li><a href="/waterfront-condos" data-track="listings_path_condos">Waterfront Condos</a></li>
+    <li><a href="/new-construction" data-track="listings_path_new">New Construction</a></li>
+    <li><a href="/featured-listings" data-track="listings_path_featured">Luke's Listings</a></li>
+  </ul>
 </section>
 
 <!-- IDX SEARCH -->
-<section id="idx-search" aria-labelledby="idx-title">
+<section id="idx-search" aria-label="Property search">
   <div class="idx-inner">
-    <div class="section-head">
-      <span class="chip chip-sale">Search</span>
-      <h2 id="idx-title">Every Home for Sale, <em>Updated Throughout the Day</em></h2>
-      <p>The same MLS data agents use. Browse freely without an account, or save homes and searches to get new matches by email.</p>
-    </div>
     <!-- iHomefinder Kestrel body script: renders search here. Keep as a plain inline script (no async/defer/module). -->
     <script>
 	document.currentScript.replaceWith(ihfKestrel.render());
 </script>
+  </div>
+</section>
+
+<!-- ABOUT THIS SEARCH (moved below the workspace) -->
+<section id="about-search" aria-labelledby="about-search-title">
+  <div class="section-inner">
+    <h2 id="about-search-title" class="about-search-title">About this home search</h2>
+    <p>Search every home on the market across Pasco, Hillsborough, Pinellas, Manatee, and Sarasota counties. Filter by price, beds, and baths, map an area, or search for features like a dock, pool, or guest house. It's the same MLS data agents use. Browse freely without an account, or save homes and searches in <a href="/property-organizer">My Home Search</a> and get new matches by email with <a href="/listings-alerts">listing alerts</a>. Found one you like? Request a private showing right from the listing.</p>
   </div>
 </section>
 

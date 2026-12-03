@@ -1,0 +1,445 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Personalized Listing Alerts | ChristianRealtor.org</title>
+<meta name="description" content="Get new Tampa Bay and Gulf Coast listings that match your search criteria by email, from the live MLS. Free, and you can unsubscribe anytime.">
+<!-- Account utility page: personalized and mostly rendered by iHomefinder, so it is kept out of search results
+     (and out of sitemap.xml) while links on it are still followed. -->
+<meta name="robots" content="noindex, follow">
+<meta property="og:title" content="Personalized Listing Alerts | ChristianRealtor.org">
+<meta property="og:description" content="Get new Tampa Bay and Gulf Coast listings that match your search criteria by email, from the live MLS. Free, and you can unsubscribe anytime.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://christianrealtor.org/listings-alerts">
+<meta property="og:image" content="https://christianrealtor.org/images/bayshore-blvd-drone-poster.jpg">
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=AW-18182566156"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'AW-18182566156');
+  gtag('config', 'G-17RKK82GG0');
+</script>
+<link rel="canonical" href="https://christianrealtor.org/listings-alerts">
+<link rel="icon" type="image/svg+xml" href="/favicon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400;1,600&family=Lato:wght@300;400;700&display=swap" rel="stylesheet">
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+  :root { --navy: #782F40; --gold: #CEB888; --white: #ffffff; --charcoal: #252525; --ink: #3A3632; --muted: #5C5650; --stone: #E6DED1; --ivory: #F4EFE6; }
+  html { scroll-behavior: smooth; }
+  body { font-family: "Lato", sans-serif; color: var(--charcoal); background: #FAF9F6; line-height: 1.7; }
+
+  /* Compact page header: the account interface below is the main content */
+  .acct-head { padding: 5.75rem 2rem 1.5rem; background: #FAF9F6; border-bottom: 1px solid var(--stone); }
+  .acct-head-inner { max-width: 1400px; margin: 0 auto; display: flex; align-items: flex-end; justify-content: space-between; gap: 1rem 2rem; flex-wrap: wrap; }
+  .acct-eyebrow { color: #7A5C2E; font-size: 0.74rem; letter-spacing: 0.18em; text-transform: uppercase; font-weight: 700; margin-bottom: 0.35rem; }
+  .acct-head h1 { font-family: "Playfair Display", serif; font-size: clamp(1.7rem, 3vw, 2.3rem); line-height: 1.2; color: var(--charcoal); font-weight: 700; margin-bottom: 0.35rem; }
+  .acct-head p.acct-lede { color: var(--ink); font-size: 1rem; max-width: 640px; }
+  .acct-links { display: flex; flex-wrap: wrap; gap: 0.5rem; }
+  .acct-links a { display: inline-flex; align-items: center; min-height: 44px; padding: 0.55rem 1.1rem; border: 1px solid #D9CFBF; border-radius: 3px; background: #fff; color: var(--charcoal); font-weight: 700; font-size: 0.88rem; text-decoration: none; }
+  .acct-links a:hover { border-color: var(--navy); color: var(--navy); }
+  .acct-links a.primary { background: var(--navy); border-color: var(--navy); color: #fff; }
+  .acct-links a.primary:hover { background: #3D1520; border-color: #3D1520; color: #fff; }
+  .acct-links a:focus-visible, .acct-help a:focus-visible { outline: 2px solid var(--navy); outline-offset: 2px; }
+
+  /* iHomefinder container: reserve space so the page doesn't jump while it loads */
+  #idx-account { padding: 1.5rem 2rem 3.5rem; min-height: 72vh; background: #fff; }
+  .idx-inner { max-width: 1400px; margin: 0 auto; }
+
+  .acct-help { background: var(--ivory); border-top: 1px solid var(--stone); padding: 2.5rem 2rem; }
+  .acct-help-inner { max-width: 1100px; margin: 0 auto; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1.5rem 2rem; }
+  .acct-help h2 { font-family: "Playfair Display", serif; font-size: 1.1rem; color: var(--charcoal); margin-bottom: 0.35rem; }
+  .acct-help p { color: var(--ink); font-size: 0.93rem; }
+  .acct-help a { color: var(--navy); font-weight: 700; text-underline-offset: 3px; }
+  .acct-fine { grid-column: 1 / -1; font-size: 0.85rem; color: var(--muted); border-top: 1px solid var(--stone); padding-top: 1.25rem; }
+
+  /* SCRIPTURE BAND + FOOTER (shared look; refined by /css/site.css) */
+  .scripture-band { background: var(--navy); padding: 2.5rem 4rem; text-align: center; }
+  .scripture-band blockquote { font-family: "Playfair Display", serif; font-style: italic; color: rgba(255,255,255,0.8); font-size: 1.1rem; max-width: 640px; margin: 0 auto 0.6rem; line-height: 1.7; }
+  .scripture-band cite { color: var(--gold); font-size: 0.78rem; letter-spacing: 0.12em; text-transform: uppercase; font-style: normal; font-weight: 700; }
+  footer { background: #3D1520; padding: 2.5rem 4rem; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 1.5rem; }
+  .footer-brand { display: flex; align-items: center; gap: 0.6rem; }
+  .footer-brand .cross { color: var(--gold); display: inline-flex; align-items: center; }
+  .footer-brand .cross .cross-icon { width: 15px; height: 15px; }
+  .footer-brand span { font-family: "Playfair Display", serif; color: var(--white); font-size: 0.95rem; }
+  .footer-tagline { color: rgba(255,255,255,0.4); font-size: 0.75rem; letter-spacing: 0.06em; margin-top: 0.3rem; }
+  .footer-links { display: flex; gap: 2rem; list-style: none; flex-wrap: wrap; }
+  .footer-links a { color: rgba(255,255,255,0.5); font-size: 0.78rem; text-decoration: none; transition: color 0.2s; letter-spacing: 0.06em; text-transform: uppercase; }
+  .footer-links a:hover { color: var(--gold); }
+  .footer-copy { color: rgba(255,255,255,0.3); font-size: 0.72rem; }
+
+  @media (max-width: 900px) {
+    .acct-head { padding: 5rem 1.25rem 1.25rem; }
+    .acct-links { width: 100%; }
+    .acct-links a { flex: 1 1 auto; justify-content: center; }
+    #idx-account { padding: 1rem 0.5rem 2.5rem; }
+    .acct-help { padding: 2rem 1.25rem; }
+    .acct-help-inner { grid-template-columns: 1fr; }
+    footer { flex-direction: column; align-items: flex-start; padding: 2.5rem 2rem; }
+    .footer-links { gap: 1rem; }
+    .scripture-band { padding: 2.5rem 2rem; }
+  }
+</style>
+<!-- Follow Up Boss Pixel -->
+<script>
+(function(w,i,d,g,e,t){w["WidgetTrackerObject"]=g;(w[g]=w[g]||function()
+{(w[g].q=w[g].q||[]).push(arguments);}),(w[g].ds=1*new Date());(e="script"),
+(t=d.createElement(e)),(e=d.getElementsByTagName(e)[0]);t.async=1;t.src=i;
+e.parentNode.insertBefore(t,e);})
+(window,"https://widgetbe.com/agent",document,"widgetTracker");
+window.widgetTracker("create", "WT-ZWFDIGED");
+window.widgetTracker("send", "pageview");
+</script>
+<!-- end Follow Up Boss Pixel -->
+<!-- iHomefinder Kestrel (V10) -->
+<script src="https://kestrel.idxhome.com/ihf-kestrel.js"></script>
+<script>
+	window.ihfKestrel = window.ihfKestrel || {};
+	ihfKestrel.config = {
+		platform: "custom",
+		activationToken: "EDEE1D9A-0611-3FFF-436742ACE55662DB",
+	};
+</script>
+<!-- end iHomefinder Kestrel -->
+<!-- SITE NAV ASSETS:START (generated by site-tools/sync-nav.py) -->
+<link rel="stylesheet" href="/css/nav.css">
+<link rel="stylesheet" href="/css/site.css">
+<script>document.documentElement.classList.add('sn-js');</script>
+<script src="/js/nav.js" defer></script>
+<!-- SITE NAV ASSETS:END -->
+</head>
+<body>
+
+<!-- SITE NAV:START (generated by site-tools/sync-nav.py; edit the menu there, not here) -->
+<a class="sn-skip" href="#sn-content">Skip to content</a>
+<header class="sn-header">
+  <div class="sn-bar">
+    <a class="sn-logo" href="/"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false"><rect x="10.5" y="2" width="3" height="20" rx="1"/><rect x="3" y="8" width="18" height="3" rx="1"/></svg><span>William Luke Holland<span class="sn-logo-sub"> | Realtor</span></span></a>
+    <nav class="sn-desktop" aria-label="Main">
+      <ul class="sn-list">
+        <li class="sn-dd sn-current">
+          <a class="sn-top" href="/listings">Search Homes</a>
+          <button class="sn-caret" type="button" aria-expanded="false" aria-controls="sn-dd-search"><span class="sn-vh">Search Homes menu</span></button>
+          <div class="sn-menu sn-two" id="sn-dd-search">
+            <div>
+              <p class="sn-col-head">Find Homes</p>
+              <ul>
+                <li><a href="/listings">Search All Homes</a></li>
+                <li><a href="/waterfront">Waterfront Homes</a></li>
+                <li><a href="/waterfront-condos">Waterfront Condos</a></li>
+                <li><a href="/new-construction">New Construction</a></li>
+                <li><a href="/featured-listings">Luke's Listings</a></li>
+              </ul>
+            </div>
+            <div class="sn-col-feature">
+              <p class="sn-col-head">Your Search</p>
+              <ul>
+                <li><a href="/property-organizer">My Home Search<span class="sn-note">Saved homes and saved searches</span></a></li>
+                <li><a href="/listings-alerts" aria-current="page">Listing Alerts<span class="sn-note">New matches by email</span></a></li>
+              </ul>
+            </div>
+          </div>
+        </li>
+        <li class="sn-dd">
+          <a class="sn-top" href="/buying">Buy</a>
+          <button class="sn-caret" type="button" aria-expanded="false" aria-controls="sn-dd-buy"><span class="sn-vh">Buy menu</span></button>
+          <div class="sn-menu" id="sn-dd-buy">
+            <ul>
+              <li><a href="/buying">Buying with Luke</a></li>
+              <li><a href="/buying#buyer-advantage">The Buyer Advantage</a></li>
+              <li><a href="/tools">Mortgage &amp; Tax Calculators</a></li>
+            </ul>
+          </div>
+        </li>
+        <li class="sn-dd">
+          <a class="sn-top" href="/selling">Sell</a>
+          <button class="sn-caret" type="button" aria-expanded="false" aria-controls="sn-dd-sell"><span class="sn-vh">Sell menu</span></button>
+          <div class="sn-menu" id="sn-dd-sell">
+            <ul>
+              <li><a href="/selling">Selling with Luke</a></li>
+              <li><a href="/home-value">What's My Home Worth?</a></li>
+              <li><a href="/waterfront#selling">Selling a Waterfront Home</a></li>
+            </ul>
+          </div>
+        </li>
+        <li class="sn-plain"><a class="sn-top" href="/renters">Rent</a></li>
+        <li class="sn-dd sn-dd-mega">
+          <a class="sn-top" href="/areas">Areas</a>
+          <button class="sn-caret" type="button" aria-expanded="false" aria-controls="sn-dd-areas"><span class="sn-vh">Areas menu</span></button>
+          <div class="sn-menu sn-mega" id="sn-dd-areas">
+          <div class="sn-col-feature">
+            <p class="sn-col-head">Start Here</p>
+            <ul>
+              <li><a href="/areas">All Area Guides</a></li>
+              <li><a href="/waterfront">Waterfront Homes</a></li>
+              <li><a href="/waterfront-condos">Waterfront Condos</a></li>
+            </ul>
+          </div>
+          <div>
+            <p class="sn-col-head">Tampa &amp; Hillsborough</p>
+            <ul>
+              <li><a href="/areas/south-tampa">South Tampa</a></li>
+              <li><a href="/areas/brandon-valrico">Brandon &amp; Valrico</a></li>
+              <li><a href="/areas/fishhawk-lithia">FishHawk &amp; Lithia</a></li>
+              <li><a href="/areas/riverview-apollo-beach">Riverview &amp; Apollo Beach</a></li>
+              <li><a href="/areas/wimauma-ruskin">Wimauma &amp; Ruskin</a></li>
+              <li><a href="/areas/sun-city-center">Sun City Center</a></li>
+            </ul>
+          </div>
+          <div>
+            <p class="sn-col-head">North of Tampa</p>
+            <ul>
+              <li><a href="/areas/wesley-chapel-new-tampa">Wesley Chapel &amp; New Tampa</a></li>
+              <li><a href="/areas/lutz-land-o-lakes">Lutz &amp; Land O' Lakes</a></li>
+              <li><a href="/areas/dade-city-zephyrhills">Dade City &amp; Zephyrhills</a></li>
+            </ul>
+          </div>
+          <div>
+            <p class="sn-col-head">Gulf Coast</p>
+            <ul>
+              <li><a href="/areas/st-petersburg">St. Petersburg</a></li>
+              <li><a href="/areas/lakewood-ranch-parrish">Lakewood Ranch &amp; Parrish</a></li>
+              <li><a href="/areas/sarasota">Sarasota</a></li>
+            </ul>
+          </div>
+          </div>
+        </li>
+        <li class="sn-dd">
+          <button class="sn-top sn-top-btn" type="button" aria-expanded="false" aria-controls="sn-dd-resources">Resources</button>
+          <div class="sn-menu" id="sn-dd-resources">
+            <ul>
+              <li><a href="/blog/tampa-bay-market-update">Monthly Market Update</a></li>
+              <li><a href="/blog">Blog &amp; Guides</a></li>
+              <li><a href="/process">How the Process Works</a></li>
+              <li><a href="/faq">FAQ</a></li>
+            </ul>
+          </div>
+        </li>
+        <li class="sn-dd">
+          <a class="sn-top" href="/difference">About</a>
+          <button class="sn-caret" type="button" aria-expanded="false" aria-controls="sn-dd-about"><span class="sn-vh">About menu</span></button>
+          <div class="sn-menu" id="sn-dd-about">
+            <ul>
+              <li><a href="/difference">The Holland Difference</a></li>
+              <li><a href="/#testimonials">Client Reviews</a></li>
+              <li><a href="/#contact">Contact Luke</a></li>
+            </ul>
+          </div>
+        </li>
+      </ul>
+    </nav>
+    <a class="sn-account" href="/property-organizer"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true" focusable="false"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4.4 3.6-7 8-7s8 2.6 8 7"/></svg><span class="sn-account-label">My Home Search</span></a>
+    <a class="sn-cta" href="/home-value">What's My Home Worth?</a>
+    <a class="sn-toggle" href="#sn-panel" aria-controls="sn-panel"><span class="sn-toggle-bars" aria-hidden="true"><span></span><span></span><span></span></span><span class="sn-toggle-label">Menu</span></a>
+  </div>
+</header>
+<div class="sn-panel" id="sn-panel">
+  <div class="sn-panel-inner">
+    <div class="sn-panel-head">
+      <span class="sn-panel-title">Menu</span>
+      <a class="sn-close" href="#">Close <span aria-hidden="true">&times;</span></a>
+    </div>
+    <nav aria-label="Main">
+      <div class="sn-quick">
+        <a class="sn-btn sn-btn-primary" href="/listings">Search Homes</a>
+        <a class="sn-btn sn-btn-outline" href="/property-organizer">My Home Search</a>
+        <a class="sn-btn sn-btn-outline" href="/home-value">What's My Home Worth?</a>
+      </div>
+      <details class="sn-acc" open>
+        <summary>Search Homes</summary>
+        <ul>
+          <li><a href="/listings">Search All Homes</a></li>
+          <li><a href="/waterfront">Waterfront Homes</a></li>
+          <li><a href="/waterfront-condos">Waterfront Condos</a></li>
+          <li><a href="/new-construction">New Construction</a></li>
+          <li><a href="/featured-listings">Luke's Listings</a></li>
+          <li><a href="/property-organizer">My Home Search</a></li>
+          <li><a href="/listings-alerts" aria-current="page">Listing Alerts</a></li>
+        </ul>
+      </details>
+      <details class="sn-acc">
+        <summary>Buy</summary>
+        <ul>
+          <li><a href="/buying">Buying with Luke</a></li>
+          <li><a href="/buying#buyer-advantage">The Buyer Advantage</a></li>
+          <li><a href="/tools">Mortgage &amp; Tax Calculators</a></li>
+        </ul>
+      </details>
+      <details class="sn-acc">
+        <summary>Sell</summary>
+        <ul>
+          <li><a href="/selling">Selling with Luke</a></li>
+          <li><a href="/home-value">What's My Home Worth?</a></li>
+          <li><a href="/waterfront#selling">Selling a Waterfront Home</a></li>
+        </ul>
+      </details>
+      <a class="sn-acc-link" href="/renters">Rent Out Your Home</a>
+      <details class="sn-acc">
+        <summary>Areas &amp; Waterfront</summary>
+        <ul class="sn-feature">
+          <li><a href="/areas">All Area Guides</a></li>
+          <li><a href="/waterfront">Waterfront Homes</a></li>
+          <li><a href="/waterfront-condos">Waterfront Condos</a></li>
+        </ul>
+        <details class="sn-acc sn-acc-sub">
+          <summary>Tampa &amp; Hillsborough</summary>
+          <ul>
+            <li><a href="/areas/south-tampa">South Tampa</a></li>
+            <li><a href="/areas/brandon-valrico">Brandon &amp; Valrico</a></li>
+            <li><a href="/areas/fishhawk-lithia">FishHawk &amp; Lithia</a></li>
+            <li><a href="/areas/riverview-apollo-beach">Riverview &amp; Apollo Beach</a></li>
+            <li><a href="/areas/wimauma-ruskin">Wimauma &amp; Ruskin</a></li>
+            <li><a href="/areas/sun-city-center">Sun City Center</a></li>
+          </ul>
+        </details>
+        <details class="sn-acc sn-acc-sub">
+          <summary>North of Tampa</summary>
+          <ul>
+            <li><a href="/areas/wesley-chapel-new-tampa">Wesley Chapel &amp; New Tampa</a></li>
+            <li><a href="/areas/lutz-land-o-lakes">Lutz &amp; Land O' Lakes</a></li>
+            <li><a href="/areas/dade-city-zephyrhills">Dade City &amp; Zephyrhills</a></li>
+          </ul>
+        </details>
+        <details class="sn-acc sn-acc-sub">
+          <summary>Gulf Coast</summary>
+          <ul>
+            <li><a href="/areas/st-petersburg">St. Petersburg</a></li>
+            <li><a href="/areas/lakewood-ranch-parrish">Lakewood Ranch &amp; Parrish</a></li>
+            <li><a href="/areas/sarasota">Sarasota</a></li>
+          </ul>
+        </details>
+      </details>
+      <details class="sn-acc">
+        <summary>Resources</summary>
+        <ul>
+          <li><a href="/blog/tampa-bay-market-update">Monthly Market Update</a></li>
+          <li><a href="/blog">Blog &amp; Guides</a></li>
+          <li><a href="/process">How the Process Works</a></li>
+          <li><a href="/faq">FAQ</a></li>
+        </ul>
+      </details>
+      <details class="sn-acc">
+        <summary>About</summary>
+        <ul>
+          <li><a href="/difference">The Holland Difference</a></li>
+          <li><a href="/#testimonials">Client Reviews</a></li>
+          <li><a href="/#contact">Contact Luke</a></li>
+        </ul>
+      </details>
+      <div class="sn-text">
+        <a class="sn-btn sn-btn-dark" href="sms:+18134371742?&amp;body=Hi%20Luke%2C%20I%20have%20a%20question%3A%20" data-cta="mobile_menu">Text Luke</a>
+        <p class="sn-text-note">Prefer to talk? Call <a href="tel:+18134371742">(813) 437-1742</a></p>
+      </div>
+    </nav>
+  </div>
+</div>
+<span id="sn-content" tabindex="-1"></span>
+<!-- SITE NAV:END -->
+
+<main id="main">
+<!-- Note: iHomefinder may replace this page's browser title and first h1 with its own generic text;
+     the KEEP PAGE TITLE script at the end of the page restores ours. -->
+<header class="acct-head">
+  <div class="acct-head-inner">
+    <div>
+      <p class="acct-eyebrow">Listing Alerts</p>
+      <h1 id="page-h1">Be First to Find Your Next Home</h1>
+      <p class="acct-lede">Receive new listings that match your search criteria, delivered directly to your inbox. Stay informed and explore at your own pace.</p>
+    </div>
+    <nav class="acct-links" aria-label="Home search">
+      <a href="/listings" class="primary">Search All Homes</a>
+      <a href="/property-organizer">My Home Search</a>
+    </nav>
+  </div>
+</header>
+
+<section id="idx-account" aria-label="Listing Alerts">
+  <div class="idx-inner">
+    <!-- iHomefinder Email Alerts. The page this URL renders is set by the Email Alerts custom page URL in the
+         iHomefinder dashboard. Keep as a plain inline script (no async/defer/module). -->
+    <script>
+	document.currentScript.replaceWith(ihfKestrel.render());
+</script>
+  </div>
+</section>
+
+<section class="acct-help" aria-label="Help">
+  <div class="acct-help-inner">
+    <div>
+      <h2>How alerts work</h2>
+      <p>Choose the area, price, and home details you care about. When new listings match, they're emailed to you.</p>
+    </div>
+    <div>
+      <h2>Your saved searches</h2>
+      <p>Alerts come from the searches you save. You'll find your saved searches in <a href="/property-organizer">My Home Search</a>.</p>
+    </div>
+    <div>
+      <h2>Rather search now?</h2>
+      <p><a href="/listings">Search every home for sale</a> with the map and keyword search, then save the search to get alerts for it.</p>
+    </div>
+    <p class="acct-fine">Your account is used to save your search and send the updates you request. See our <a href="/privacy">Privacy Policy</a>.</p>
+  </div>
+</section>
+</main>
+
+<!-- SCRIPTURE BAND -->
+<div class="scripture-band">
+  <blockquote>"Trust in the Lord with all your heart and lean not on your own understanding; in all your ways submit to Him, and He will make your paths straight."</blockquote>
+  <cite>Proverbs 3:5–6</cite>
+</div>
+
+<footer>
+  <div>
+    <div class="footer-brand">
+      <span class="cross"><svg class="cross-icon" viewBox="0 0 24 24" fill="currentColor" xmlns="http://www.w3.org/2000/svg"><rect x="10.5" y="2" width="3" height="20" rx="1"/><rect x="3" y="8" width="18" height="3" rx="1"/></svg></span>
+      <span>William Luke Holland | Realtor</span>
+    </div>
+    <div class="footer-tagline">Serving Dade City to Sarasota &amp; the Gulf Coast Beaches</div>
+  </div>
+  <ul class="footer-links">
+    <li><a href="https://christianrealtor.org/#faith">Our Values</a></li>
+    <li><a href="https://christianrealtor.org/#testimonials">Testimonials</a></li>
+    <li><a href="https://christianrealtor.org/#contact">Contact</a></li>
+    <li><a href="/difference">The Holland Difference</a></li>
+    <li><a href="/faq">FAQ</a></li>
+    <li><a href="/privacy">Privacy Policy</a></li>
+    <li><a href="https://www.instagram.com/williamlukeholland/" target="_blank" rel="noopener">Instagram</a></li>
+    <li><a href="https://www.tiktok.com/@williamlukeholland" target="_blank" rel="noopener">TikTok</a></li>
+  </ul>
+  <div style="text-align: right;">
+    <div class="footer-copy">© 2026 William Luke Holland LLC · christianrealtor.org</div>
+    <div class="footer-copy" style="margin-top: 0.25rem;">FL License #SL3590135 · MLS #261595100</div>
+  </div>
+</footer>
+<div style="background: #131217; padding: 1rem 4rem; display: flex; align-items: center; justify-content: center; gap: 0.75rem; flex-wrap: wrap;">
+  <img src="/images/future-home-realty-logo.jpg" alt="Future Home Realty Inc Tampa Bay" width="66" height="22" style="height: 22px; width: auto; opacity: 0.85;">
+  <span style="color: rgba(255,255,255,0.35); font-size: 0.7rem; letter-spacing: 0.04em;">William Luke Holland LLC is affiliated with Future Home Realty, Inc.</span>
+</div>
+
+<!-- KEEP PAGE TITLE: if iHomefinder replaces the browser title or the h1 with its own generic text, put ours back.
+     Only text listed in GENERIC is replaced, so listing-specific titles are left alone. -->
+<script>
+(function () {
+  var GENERIC = ['Property Search', 'Property Organizer', 'Email Alerts', 'Listing Alerts', 'My Account', 'Sign In', 'Login'];
+  var title = document.title;
+  var h1 = document.getElementById('page-h1');
+  var h1Html = h1 ? h1.innerHTML : '';
+  function generic(s) { return GENERIC.indexOf((s || '').trim()) !== -1; }
+  function restore() {
+    if (generic(document.title)) document.title = title;
+    if (h1 && generic(h1.textContent)) h1.innerHTML = h1Html;
+  }
+  var t = document.querySelector('title');
+  if (window.MutationObserver) {
+    if (t) new MutationObserver(restore).observe(t, { childList: true, characterData: true, subtree: true });
+    if (h1) new MutationObserver(restore).observe(h1, { childList: true, characterData: true, subtree: true });
+  }
+  window.addEventListener('load', restore);
+})();
+</script>
+</body>
+</html>
