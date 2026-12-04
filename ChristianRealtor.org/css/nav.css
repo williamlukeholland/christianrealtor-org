@@ -203,3 +203,21 @@ html.sn-locked, html.sn-locked body { overflow: hidden; }
 @media print {
   .sn-header, .sn-panel, .sn-skip { display: none !important; }
 }
+
+/* Garnet header bar (Dec 4, 2026): garnet bar, ivory text, gold accents and a gold
+   "What's My Home Worth?" button. Dropdown menus and the mobile panel stay light. */
+.sn-bar { background: var(--sn-garnet); border-bottom: 2px solid var(--sn-gold); -webkit-backdrop-filter: none; backdrop-filter: none; }
+.sn-logo svg { color: var(--sn-gold); }
+.sn-logo > span { color: #FAF7F0; }
+.sn-logo-sub { color: rgba(250,247,240,0.7); }
+.sn-top { color: #FAF7F0; }
+.sn-top:hover, .sn-top[aria-current="page"], .sn-dd.sn-current > .sn-top, .sn-dd:hover > .sn-top { color: var(--sn-gold); }
+.sn-caret, .sn-top-btn::after { color: rgba(250,247,240,0.75); }
+.sn-account, .sn-toggle { color: #FAF7F0; }
+.sn-account:hover, .sn-account[aria-current="page"] { color: var(--sn-gold); }
+.sn-cta { background: var(--sn-gold); border-color: var(--sn-gold); color: var(--sn-garnet-dark); }
+.sn-cta:hover, .sn-cta[aria-current="page"] { background: #E2D1A8; border-color: #E2D1A8; color: var(--sn-garnet-dark); }
+.sn-header a:focus-visible, .sn-header button:focus-visible { outline: 2px solid var(--sn-gold); outline-offset: 2px; }
+.sn-menu a:focus-visible { outline-color: var(--sn-garnet); }
+/* Mobile Areas list: region headings inside the single Areas section */
+.sn-acc-head { margin: 0.75rem 0 0.15rem; padding-top: 0.75rem; border-top: 1px solid #EFE9DF; color: #7A5C2E; font: 700 0.72rem "Lato", sans-serif; letter-spacing: 0.14em; text-transform: uppercase; }

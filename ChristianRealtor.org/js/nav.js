@@ -133,4 +133,18 @@
       });
     }
   });
+
+  /* ---------- Phone tap measurement (GA4 event, not a conversion) ----------
+     Same rule: links with data-track are measured by their page's own script. */
+  doc.addEventListener('click', function (e) {
+    var link = e.target.closest ? e.target.closest('a[href^="tel:"]') : null;
+    if (!link || link.hasAttribute('data-track')) return;
+    if (typeof window.gtag === 'function') {
+      window.gtag('event', 'phone_click', {
+        link_location: link.getAttribute('data-cta') || '',
+        link_text: (link.textContent || '').trim().slice(0, 60),
+        page_path: window.location.pathname
+      });
+    }
+  });
 })();
