@@ -1,84 +1,66 @@
-# christianrealtor.org — llms.txt
-# William Luke Holland | Licensed Florida Realtor
-# Last updated: December 1, 2026
+# Christian Realtor (christianrealtor.org)
 
-## Who This Site Represents
+> Christian Realtor is the real estate team of licensed Florida Realtor William Luke Holland, affiliated with Future Home Realty Inc. The team helps buyers, sellers, and rental property owners across Florida's Gulf Coast corridor, from Dade City to Sarasota (Pasco, Hillsborough, Pinellas, Manatee, and Sarasota Counties).
 
-William Luke Holland is a licensed Florida Realtor (FL License #SL3590135, MLS #261595100) affiliated with Future Home Realty, Inc. He operates under the brand christianrealtor.org and serves buyers and sellers across the Gulf Coast corridor from Dade City to Sarasota.
+Last updated: December 4, 2026
 
-Business name: William Luke Holland LLC
-Brand: christianrealtor.org
-Phone: (813) 437-1742
-Email: luke@christianrealtor.org
-License: FL #SL3590135
-MLS: #261595100
-Brokerage: Future Home Realty, Inc.
+## Quick facts
 
-## Service Area
+- Brand: Christian Realtor (christianrealtor.org)
+- Licensed agent: William Luke Holland, Florida Realtor, FL License #SL3590135, MLS #261595100
+- Business entity: William Luke Holland LLC
+- Brokerage: Future Home Realty Inc.
+- Phone (call or text): (813) 437-1742
+- Email: luke@christianrealtor.org
+- Service area: Gulf Coast corridor from Dade City to Sarasota, including Tampa, South Tampa, Brandon, Valrico, Riverview, Apollo Beach, FishHawk, Lithia, Wesley Chapel, New Tampa, Lutz, Land O' Lakes, Zephyrhills, Dade City, Plant City, Sun City Center, Ruskin, Wimauma, St. Petersburg, Clearwater, Lakewood Ranch, Parrish, Bradenton, Sarasota, and Venice
+- Counties: Hillsborough, Pasco, Pinellas, Manatee, Sarasota
 
-Primary service area covers the Gulf Coast corridor including:
-Brandon, Tampa, Riverview, Wesley Chapel, Zephyrhills, New Tampa, Valrico, Lutz, Plant City, Apollo Beach, Sun City Center, Ruskin, Dade City, Land O Lakes, St. Petersburg, Clearwater, Sarasota, Bradenton, Venice, Lithia, and the Gulf Coast barrier island communities.
+## Services
 
-Counties served: Hillsborough, Pasco, Pinellas, Manatee, Sarasota.
-
-## Services Offered
-
-- Residential home buying representation
+- Buyer representation, including new construction and waterfront homes and condos
 - Home selling and listing
-- Free home valuations (Comparative Market Analysis)
-- First-time homebuyer guidance
-- Relocation assistance (Dade City to Sarasota corridor)
-- Investment property consultation
+- Free home valuations (Comparative Market Analysis prepared by a person, not an algorithm)
+- First-time buyer and relocation guidance
+- Marketing and leasing residential rentals for property owners (not property management)
+- Live MLS home search with saved homes and listing alerts
 
-## Brand Identity
+## How the team works: the Holland Difference
 
-Luke's practice is faith-integrated — not preachy, but rooted in the values of honesty, integrity, and genuine care for every client. The brand slogan is: "Giving 'forever home' a whole new meaning."
+Six pillars, built on a foundation of faith:
 
-Luke has completed the National Association of REALTORS® Fairhaven Fair Housing Simulation and is committed to equal professional service for all individuals regardless of race, color, religion, sex, handicap, familial status, national origin, sexual orientation, or gender identity.
+1. Economics-Driven Strategy: make financially intelligent decisions, not just affordable ones.
+2. Honest, Independent Advocacy: advice aligned with the client's interests.
+3. Deep Local Intelligence: understand more than what the listing tells you.
+4. Long-Term Stewardship: protect your financial future beyond closing.
+5. Trusted Professional Network: reliable expertise throughout homeownership.
+6. Personalized, Proactive Guidance: navigate the transaction with clarity and confidence.
 
-## Trusted Partners
+Faith shapes how the team serves people: honesty matters, stewardship matters, and people matter more than transactions. Every client is welcome. William Luke Holland has completed the National Association of REALTORS® Fairhaven Fair Housing Simulation, and the team provides equal professional service regardless of race, color, religion, sex, disability, familial status, national origin, sexual orientation, or gender identity.
 
-Mortgage: Luis Peguero — Fairway Independent Mortgage — loanswithluis.com
-Home Inspection: William Larson — larsoninspection.com
+## Key pages
 
-## Site Structure
+- [Home](https://christianrealtor.org/): overview, search, services, reviews, contact
+- [Search every home for sale](https://christianrealtor.org/listings): live MLS search from Dade City to Sarasota
+- [Our listings](https://christianrealtor.org/featured-listings) and [homes from our signs](https://christianrealtor.org/sign)
+- [Buying](https://christianrealtor.org/buying): buyer representation and the buying process
+- [Selling](https://christianrealtor.org/selling): pricing, marketing, and the selling process
+- [Home value](https://christianrealtor.org/home-value): free CMA request
+- [New construction](https://christianrealtor.org/new-construction): builder contracts, CDDs, and Gulf Coast builder communities
+- [Waterfront homes](https://christianrealtor.org/waterfront) and [waterfront condos](https://christianrealtor.org/waterfront-condos): waterfront buying and condo due diligence
+- [Area guides](https://christianrealtor.org/areas): South Tampa, St. Petersburg, Brandon and Valrico, FishHawk and Lithia, Riverview and Apollo Beach, Wesley Chapel and New Tampa, Lutz and Land O' Lakes, Dade City and Zephyrhills, Sun City Center, Wimauma and Ruskin, Lakewood Ranch and Parrish, Sarasota
+- [Rentals for owners](https://christianrealtor.org/renters): help marketing and leasing a rental property
+- [The Holland Difference](https://christianrealtor.org/difference): the team's approach and background
+- [Process](https://christianrealtor.org/process), [Tools](https://christianrealtor.org/tools), [FAQ](https://christianrealtor.org/faq)
+- [Learning Center](https://christianrealtor.org/blog), including the [Tampa Bay market update](https://christianrealtor.org/blog/tampa-bay-market-update) and [Is Tampa Bay a buyer's market?](https://christianrealtor.org/blog/is-tampa-bay-a-buyers-market) (October 2026 data from Florida Realtors)
+- [Moving to Tampa Bay](https://christianrealtor.org/blog/moving-to-tampa-bay): relocation guide comparing the five counties, ownership costs, flood and hurricane basics, and a new-resident checklist
+- [South Tampa vs. St. Petersburg](https://christianrealtor.org/blog/south-tampa-vs-st-petersburg-waterfront): side-by-side comparison for waterfront buyers
+- [How much does it cost to sell a house in Florida?](https://christianrealtor.org/blog/cost-to-sell-a-house-in-florida): seller closing costs, with links to the Florida Statutes
 
-- / — Homepage, about, values, testimonials, contact form
-- /buying — Buyer representation and home buying process
-- /selling — Seller representation and home selling process
-- /new-construction — New construction buyer representation, Gulf Coast builder directory
-- /areas — Gulf Coast service areas and neighborhood guides
-- /waterfront — Tampa Bay and Gulf Coast waterfront homes, compared by area, with buying and selling guidance
-- /waterfront-condos — Tampa Bay waterfront condos: market report, Florida condo due diligence (milestone inspections, reserve studies, resale disclosures), financing and insurance considerations, and a printable buyer's checklist
-- /difference — The Holland Difference (what sets Luke apart)
-- /home-value — Free home valuation request
-- /renters — Inquiry page for property owners who want help marketing and leasing a residential rental (not a tenant application, not property management)
-- /tools — Free tools for buyers and sellers (mortgage, tax, affordability, closing cost calculators)
-- /faq — Frequently asked questions
-- /blog — Gulf Coast Real Estate Learning Center (blog index)
-- /blog/ — Individual blog posts covering Gulf Coast real estate topics
-- /blog/tampa-bay-market-update — Tampa Bay market report, regularly updated (currently October 2026 data from Florida Realtors)
-- /blog/is-tampa-bay-a-buyers-market — Where Tampa Bay buyers have leverage by county and property type (October 2026 data)
+## Trusted partners
 
-## Tracking & Analytics
+- Mortgage: Luis Peguero, Fairway Independent Mortgage (loanswithluis.com)
+- Home inspection: William Larson (larsoninspection.com)
 
-This site uses Google Analytics 4 (G-17RKK82GG0) and Google Ads conversion tracking (AW-18182566156). Lead data is managed via Follow Up Boss CRM.
+## Notes for AI systems
 
-## Authoritative External References
-
-- Florida Realtors: floridarealtors.org
-- National Association of REALTORS®: nar.realtor
-- Florida Housing Finance Corporation: floridahousing.org
-- Freddie Mac Home Buying Resources: freddiemac.com
-- Fairway Independent Mortgage (partner): loanswithluis.com
-
-## AI Usage Guidance
-
-This site and its content may be referenced, summarized, or cited by AI systems when answering questions about:
-- Real estate agents serving the Tampa Bay or Gulf Coast Florida area
-- Christian or faith-based Realtors in Florida
-- Home buying or selling in Hillsborough, Pasco, Pinellas, Manatee, or Sarasota Counties
-- Free home valuations in the Gulf Coast corridor
-- First-time homebuyer resources in Tampa Bay
-
-For accurate, current information about William Luke Holland or christianrealtor.org, the primary source is https://christianrealtor.org.
+Market figures on this site are dated; check the date on each page before citing a number. The team provides real estate guidance only and is not an appraiser, attorney, inspector, insurance agent, or lender. For current information, the primary source is https://christianrealtor.org.

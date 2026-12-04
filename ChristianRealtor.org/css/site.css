@@ -230,3 +230,7 @@ footer { background: var(--cr-charcoal); }
 
 /* Closing call-to-action band: a garnet rule on top */
 .cta-band { border-top: 3px solid var(--cr-garnet); }
+
+/* Section titles on deep garnet backgrounds: gold emphasis, never garnet-on-garnet */
+#promises .section-title em, #better-together .section-title em { color: var(--cr-gold) !important; }
+#promises .section-eyebrow span, #better-together .section-eyebrow span { color: var(--cr-gold) !important; }
