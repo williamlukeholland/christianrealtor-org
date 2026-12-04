@@ -234,3 +234,24 @@ footer { background: var(--cr-charcoal); }
 /* Section titles on deep garnet backgrounds: gold emphasis, never garnet-on-garnet */
 #promises .section-title em, #better-together .section-title em { color: var(--cr-gold) !important; }
 #promises .section-eyebrow span, #better-together .section-eyebrow span { color: var(--cr-gold) !important; }
+
+/* Area page "On this page" menu (Dec 2026) */
+.area-jump { background: #fff; border-bottom: 1px solid var(--cr-stone, #E6DED1); }
+.area-jump ul { list-style: none; margin: 0 auto; padding: 0.7rem 1.25rem; max-width: 1200px; display: flex; gap: 0.5rem; justify-content: center; flex-wrap: wrap; }
+.area-jump a { display: inline-block; padding: 0.42rem 0.95rem; border: 1px solid #E6DED1; border-radius: 999px; color: #782F40; font: 700 0.74rem/1.2 "Lato", sans-serif; letter-spacing: 0.08em; text-transform: uppercase; text-decoration: none; white-space: nowrap; transition: background 0.2s, color 0.2s, border-color 0.2s; }
+.area-jump a:hover, .area-jump a:focus-visible { background: #782F40; border-color: #782F40; color: #fff; }
+.area-jump a:focus-visible { outline: 2px solid #CEB888; outline-offset: 2px; }
+#main > section[id] { scroll-margin-top: 4.5rem; }
+@media (max-width: 760px) {
+  .area-jump ul { flex-wrap: nowrap; justify-content: flex-start; overflow-x: auto; -webkit-overflow-scrolling: touch; scrollbar-width: none; padding: 0.6rem 1rem; }
+  .area-jump ul::-webkit-scrollbar { display: none; }
+}
+
+/* RamseyTrusted callout (Dec 2026). Copy follows Ramsey's naming rules: one word, never next to "Realtor". */
+.rt-callout { margin: 2rem 0 0; padding: 1.4rem 1.6rem; background: #FAF7F0; border: 1px solid #E6DED1; border-left: 3px solid #CEB888; border-radius: 2px; text-align: left; }
+.rt-callout h3 { font-family: "Playfair Display", serif; font-size: 1.15rem; color: #782F40; font-weight: 700; margin: 0 0 0.45rem; line-height: 1.35; }
+.rt-callout p { color: #4A5568; font-size: 0.95rem; line-height: 1.75; margin: 0 0 0.6rem; }
+.rt-callout p:last-child { margin-bottom: 0; }
+.rt-callout a { color: #782F40; font-weight: 700; text-decoration: underline; text-underline-offset: 2px; }
+.rt-note { font-size: 0.82rem !important; color: #718096 !important; }
+#ramseytrusted { scroll-margin-top: 90px; }

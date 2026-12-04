@@ -85,6 +85,12 @@
   force = true
 
 [[redirects]]
+  from = "/areas/clearwater-dunedin.html"
+  to = "/areas/clearwater-dunedin"
+  status = 301
+  force = true
+
+[[redirects]]
   from = "/areas/sun-city-center.html"
   to = "/areas/sun-city-center"
   status = 301
@@ -141,6 +147,12 @@
 [[redirects]]
   from = "/difference.html"
   to = "/difference"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/reo.html"
+  to = "/reo"
   status = 301
   force = true
 

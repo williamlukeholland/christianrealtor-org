@@ -81,6 +81,7 @@ AREAS = [
     ]),
     ("Gulf Coast", [
         ("St. Petersburg", "/areas/st-petersburg"),
+        ("Clearwater &amp; Dunedin", "/areas/clearwater-dunedin"),
         ("Lakewood Ranch &amp; Parrish", "/areas/lakewood-ranch-parrish"),
         ("Sarasota", "/areas/sarasota"),
     ]),
@@ -93,6 +94,7 @@ RESOURCES = [
 ]
 ABOUT = [
     ("The Holland Difference", "/difference"),
+    ("REO &amp; Institutional Services", "/reo"),
     ("Client Reviews", "/#testimonials"),
     ("Contact Us", "/#contact"),
 ]

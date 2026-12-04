@@ -12,7 +12,7 @@ Last updated: December 4, 2026
 - Brokerage: Future Home Realty Inc.
 - Phone (call or text): (813) 437-1742
 - Email: luke@christianrealtor.org
-- Service area: Gulf Coast corridor from Dade City to Sarasota, including Tampa, South Tampa, Brandon, Valrico, Riverview, Apollo Beach, FishHawk, Lithia, Wesley Chapel, New Tampa, Lutz, Land O' Lakes, Zephyrhills, Dade City, Plant City, Sun City Center, Ruskin, Wimauma, St. Petersburg, Clearwater, Lakewood Ranch, Parrish, Bradenton, Sarasota, and Venice
+- Service area: Gulf Coast corridor from Dade City to Sarasota, including Tampa, South Tampa, Brandon, Valrico, Riverview, Apollo Beach, FishHawk, Lithia, Wesley Chapel, New Tampa, Lutz, Land O' Lakes, Zephyrhills, Dade City, Plant City, Sun City Center, Ruskin, Wimauma, St. Petersburg, Clearwater, Dunedin, Lakewood Ranch, Parrish, Bradenton, Sarasota, and Venice
 - Counties: Hillsborough, Pasco, Pinellas, Manatee, Sarasota
 
 ## Services
@@ -47,9 +47,10 @@ Faith shapes how the team serves people: honesty matters, stewardship matters, a
 - [Home value](https://christianrealtor.org/home-value): free CMA request
 - [New construction](https://christianrealtor.org/new-construction): builder contracts, CDDs, and Gulf Coast builder communities
 - [Waterfront homes](https://christianrealtor.org/waterfront) and [waterfront condos](https://christianrealtor.org/waterfront-condos): waterfront buying and condo due diligence
-- [Area guides](https://christianrealtor.org/areas): South Tampa, St. Petersburg, Brandon and Valrico, FishHawk and Lithia, Riverview and Apollo Beach, Wesley Chapel and New Tampa, Lutz and Land O' Lakes, Dade City and Zephyrhills, Sun City Center, Wimauma and Ruskin, Lakewood Ranch and Parrish, Sarasota
+- [Area guides](https://christianrealtor.org/areas): South Tampa, St. Petersburg, Clearwater and Dunedin (https://christianrealtor.org/areas/clearwater-dunedin), Brandon and Valrico, FishHawk and Lithia, Riverview and Apollo Beach, Wesley Chapel and New Tampa, Lutz and Land O' Lakes, Dade City and Zephyrhills, Sun City Center, Wimauma and Ruskin, Lakewood Ranch and Parrish, Sarasota
 - [Rentals for owners](https://christianrealtor.org/renters): help marketing and leasing a rental property
 - [The Holland Difference](https://christianrealtor.org/difference): the team's approach and background
+- [REO & Institutional Services](https://christianrealtor.org/reo): REO listing, asset disposition, BPO and reporting services for banks, asset managers and mortgage servicers in Hillsborough, Pasco, Pinellas, Polk, Highlands, Manatee and Sarasota counties ([capability statement PDF](https://christianrealtor.org/reo-capability-statement.pdf))
 - [Process](https://christianrealtor.org/process), [Tools](https://christianrealtor.org/tools), [FAQ](https://christianrealtor.org/faq)
 - [Learning Center](https://christianrealtor.org/blog), including the [Tampa Bay market update](https://christianrealtor.org/blog/tampa-bay-market-update) and [Is Tampa Bay a buyer's market?](https://christianrealtor.org/blog/is-tampa-bay-a-buyers-market) (October 2026 data from Florida Realtors)
 - [Moving to Tampa Bay](https://christianrealtor.org/blog/moving-to-tampa-bay): relocation guide comparing the five counties, ownership costs, flood and hurricane basics, and a new-resident checklist
